@@ -9,7 +9,7 @@ This project gathers contributions in formal combinatorics.
 # enum
 
 *enum* is a library of formally verified enumeration programs, still under development.
-The current release contains enumeration programs in [Why3](http://why3.lri.fr/). See the file [Why3/README.md](https://github.com/alaingiorgetti/enum/blob/master/Why3/README.md) for details.
+The current release contains enumeration programs in [Why3](http://why3.lri.fr/). Clone or download the project [https://github.com/alaingiorgetti/enum](https://github.com/alaingiorgetti/enum). Then read the file [Why3/README.md](https://github.com/alaingiorgetti/enum/blob/master/Why3/README.md).
 
 People
 ======
