@@ -11,3 +11,12 @@ This project gathers contributions in formal combinatorics.
 *enum* is a library of formally verified enumeration programs, still under development.
 The current release contains enumeration programs in [Why3](http://why3.lri.fr/). See the file Why3/README.md for details.
 
+People
+======
+
+* [Alain Giorgetti](http://members.femto-st.fr/alain-giorgetti/en), University of Franche-Comté, FEMTO-ST Institute
+
+Students
+--------
+
+* Rémi Lazarini, master student, University of Franche-Comté, 2018
